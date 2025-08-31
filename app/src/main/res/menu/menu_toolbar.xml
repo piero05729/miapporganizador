@@ -1,0 +1,11 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_buscar"
+        android:title="Buscar"
+        android:icon="@android:drawable/ic_menu_search"
+        android:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_acerca"
+        android:title="Acerca de"
+        android:showAsAction="never" />
+</menu>
